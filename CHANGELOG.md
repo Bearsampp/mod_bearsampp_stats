@@ -5,18 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2026.12.12] - 2026-12-12
+## [2026.12.12.1] - 2026-12-12
 
 ### Changed
 
-* Update version to 2026.10.08.1 [skip ci] ([e75e2e1](https://github.com/Bearsampp/mod_bearsampp_stats/commit/e75e2e1))
-* 🔄 synced local '.github/workflows/stats-daily-with-chart.yml' with remote '.releases/stats-daily-with-chart.yml' ([ce98afa](https://github.com/Bearsampp/mod_bearsampp_stats/commit/ce98afa))
-* Update stats downloads snapshot ([c7f03aa](https://github.com/Bearsampp/mod_bearsampp_stats/commit/c7f03aa))
-* Merge pull request #2 from Bearsampp/update-stats ([2d4e277](https://github.com/Bearsampp/mod_bearsampp_stats/commit/2d4e277))
-* 🔄 synced local '.github/workflows/stats-daily-with-chart.yml' with remote '.releases/stats-daily-with-chart.yml' ([070bc39](https://github.com/Bearsampp/mod_bearsampp_stats/commit/070bc39))
-* Update license from GPL-2.0 to GPL-3.0 and refine module documentation ([bb1d4a2](https://github.com/Bearsampp/mod_bearsampp_stats/commit/bb1d4a2))
-* Merge remote-tracking branch 'origin/main' ([ebc94e8](https://github.com/Bearsampp/mod_bearsampp_stats/commit/ebc94e8))
-* Simplify action version references by removing commit SHA pins ([7b16c31](https://github.com/Bearsampp/mod_bearsampp_stats/commit/7b16c31))
 * Update version to 2026.10.09 [skip ci] ([6ed4569](https://github.com/Bearsampp/mod_bearsampp_stats/commit/6ed4569))
 * Update stats downloads snapshot ([7b32ed2](https://github.com/Bearsampp/mod_bearsampp_stats/commit/7b32ed2))
 * Merge pull request #3 from Bearsampp/update-stats ([fad4c5b](https://github.com/Bearsampp/mod_bearsampp_stats/commit/fad4c5b))
@@ -93,4 +85,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Update stats downloads snapshot ([71e99ba](https://github.com/Bearsampp/mod_bearsampp_stats/commit/71e99ba))
 * Update module structure and stats rendering ([ee45cb2](https://github.com/Bearsampp/mod_bearsampp_stats/commit/ee45cb2))
 * Merge remote-tracking branch 'origin/main' ([8346404](https://github.com/Bearsampp/mod_bearsampp_stats/commit/8346404))
+* Update version to 2026.12.12 [skip ci] ([d704ac9](https://github.com/Bearsampp/mod_bearsampp_stats/commit/d704ac9))
+* Merge remote-tracking branch 'origin/main' ([01deeb9](https://github.com/Bearsampp/mod_bearsampp_stats/commit/01deeb9))
+
+### Removed
+
+* Remove module attribute from services folder manifest entry ([e904617](https://github.com/Bearsampp/mod_bearsampp_stats/commit/e904617))
 

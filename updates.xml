@@ -6,10 +6,10 @@
     <element>mod_bearsampp_stats</element>
     <type>module</type>
     <client>site</client>
-    <version>2026.12.12</version>
+    <version>2026.12.12.1</version>
     <infourl title="Bearsampp Stats">https://bearsampp.com</infourl>
     <downloads>
-      <downloadurl type="full" format="zip">https://github.com/Bearsampp/mod_bearsampp_stats/releases/download/2026.12.12/mod_bearsampp_stats_2026.12.12.zip</downloadurl>
+      <downloadurl type="full" format="zip">https://github.com/Bearsampp/mod_bearsampp_stats/releases/download/2026.12.12.1/mod_bearsampp_stats_2026.12.12.1.zip</downloadurl>
     </downloads>
     <tags>
       <tag>stats</tag>
@@ -17,6 +17,6 @@
       <tag>dashboard</tag>
     </tags>
     <targetplatform name="joomla" version="(5|6).*" />
-    <sha256>848a365e682a15c8b83e504770549bb67b119a31f53afdf97a6ac2ec9930bea0</sha256>
+    <sha256>1d00e5e2fa564e06523b22e7553ef93976710c16192451bf23692cba677cc4a0</sha256>
   </update>
 </updates>
