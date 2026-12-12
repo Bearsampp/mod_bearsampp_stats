@@ -7,24 +7,37 @@
  * @link        https://github.com/Bearsampp/mod_bearsampp_stats
  */
 
-defined('_JEXEC') or die;
+namespace Bearsampp\Module\Stats\Site\Helper;
 
-class ModBearsamppStatsHelper
+use Joomla\Registry\Registry;
+
+// phpcs:disable PSR1.Files.SideEffects
+\defined('_JEXEC') or die;
+// phpcs:enable PSR1.Files.SideEffects
+
+/**
+ * Helper for mod_bearsampp_stats.
+ *
+ * @since  2026.10.09
+ */
+class StatsHelper
 {
     /**
      * Get list of modules to display
      *
-     * @param   \Joomla\Registry\Registry  $params
+     * @param   Registry  $params  The module parameters.
      *
      * @return  array
+     *
+     * @since   2026.10.09
      */
-    public static function getModules($params)
+    public function getModules(Registry $params): array
     {
         $listRaw     = trim((string) $params->get('modules_list', ''));
         $branch      = trim((string) $params->get('branch', 'main'));
         $ttl         = (int) $params->get('cache_ttl_minutes', 30);
         $statsFolder = trim((string) $params->get('stats_folder', 'stats'));
-        $owner       = self::getOwner($params);
+        $owner       = $this->getOwner($params);
 
         // Sanitize folder name (single folder segment, no path traversal)
         $statsFolder = preg_replace('#[^a-zA-Z0-9._-]#', '', $statsFolder ?: 'stats');
@@ -107,11 +120,13 @@ class ModBearsamppStatsHelper
      * Accepts "https://github.com/Bearsampp", "github.com/Bearsampp", "Bearsampp" or
      * "Bearsampp/mod_bearsampp_stats" (only the first path segment is used).
      *
-     * @param   \Joomla\Registry\Registry  $params
+     * @param   Registry  $params  The module parameters.
      *
      * @return  string
+     *
+     * @since   2026.10.09
      */
-    public static function getOwner($params)
+    public function getOwner(Registry $params): string
     {
         $owner = trim((string) $params->get('repo_owner'));
         $owner = preg_replace('#^(?:https?://)?(?:www\.)?github\.com/#i', '', $owner);
