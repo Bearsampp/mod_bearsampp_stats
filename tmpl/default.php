@@ -23,7 +23,7 @@ $wa->registerAndUseScript(
     'mod_bearsampp_stats.script',
     'mod_bearsampp_stats/mod_bearsampp_stats.js',
     [],
-    ['type' => 'module'],
+    ['defer' => true],
     ['core', 'mod_bearsampp_stats.marked', 'mod_bearsampp_stats.dompurify']
 );
 

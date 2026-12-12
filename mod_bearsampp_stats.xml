@@ -2,12 +2,12 @@
 <extension type="module" client="site" method="upgrade">
 	<name>MOD_BEARSAMPP_STATS</name>
 	<author>Bearsampp</author>
-	<creationDate>2026 October 17</creationDate>
+	<creationDate>2026 December 12</creationDate>
 	<copyright>Copyright (C) 2025 - 2026 Bearsampp</copyright>
 	<license>GNU General Public License version 3 or later</license>
 	<authorEmail>support@bearsampp.com</authorEmail>
 	<authorUrl>https://bearsampp.com</authorUrl>
-	<version>2026.10.09</version>
+	<version>2026.12.12.1</version>
 	<description>MOD_BEARSAMPP_STATS_DESC</description>
 	<dependencies>
 		<php version="8.1" />
@@ -17,7 +17,8 @@
 	<files>
 		<filename module="mod_bearsampp_stats">mod_bearsampp_stats.php</filename>
 		<filename>mod_bearsampp_stats.xml</filename>
-		<filename>helper.php</filename>
+		<folder>services</folder>
+		<folder>src</folder>
 		<folder>tmpl</folder>
 		<folder>media</folder>
 		<folder>language</folder>
