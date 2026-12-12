@@ -9,7 +9,6 @@
 	<authorUrl>https://bearsampp.com</authorUrl>
 	<version>2026.10.09</version>
 	<description>MOD_BEARSAMPP_STATS_DESC</description>
-	<namespace path="src">Bearsampp\Module\Stats</namespace>
 	<dependencies>
 		<php version="8.1" />
 		<joomla version="5.0" />
