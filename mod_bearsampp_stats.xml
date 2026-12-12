@@ -18,7 +18,7 @@
 	<files>
 		<filename module="mod_bearsampp_stats">mod_bearsampp_stats.php</filename>
 		<filename>mod_bearsampp_stats.xml</filename>
-		<folder module="mod_bearsampp_stats">services</folder>
+		<folder>services</folder>
 		<folder>src</folder>
 		<folder>tmpl</folder>
 		<folder>media</folder>
